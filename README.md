@@ -1,2 +1,1 @@
-# Samuelrw.github.io
-Samuel Hatangimana’s portfolio — network engineering, cybersecurity and applied projects in Rwanda.
+# Samuel Hatangimana\n\n[Visit my portfolio](https://samuelrw.github.io/) · [Explore the network lab](https://samuelrw.github.io/enterprise-network-design-ospf/)\n\nA static portfolio built with HTML, CSS and inline SVG. Open index.html locally to preview it.\n
